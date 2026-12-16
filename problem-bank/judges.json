@@ -2108,6 +2108,13 @@
           "MCD"
         ],
         "expected": 1400
+      },
+      {
+        "label": "repeated standalone symbols",
+        "input": [
+          "DCCCLXXX"
+        ],
+        "expected": 880
       }
     ],
     "paramNames": [
@@ -2171,6 +2178,13 @@
           444
         ],
         "expected": "CDXLIV"
+      },
+      {
+        "label": "standalone tens",
+        "input": [
+          2024
+        ],
+        "expected": "MMXXIV"
       }
     ],
     "paramNames": [

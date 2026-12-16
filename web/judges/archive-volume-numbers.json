@@ -58,6 +58,13 @@
         "MCD"
       ],
       "expected": 1400
+    },
+    {
+      "label": "repeated standalone symbols",
+      "input": [
+        "DCCCLXXX"
+      ],
+      "expected": 880
     }
   ],
   "paramNames": [
